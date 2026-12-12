@@ -1,0 +1,32 @@
+﻿Screen ID,Hash route,Màn hình,Status,Evidence
+H01,#/,Homepage,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+S01,#/dich-vu,Danh mục dịch vụ,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+S02,#/dich-vu/cham-soc-tai-nha,Chi tiết chăm sóc tại nhà,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+S03,#/dich-vu/cham-soc-tai-benh-vien,Chi tiết chăm sóc tại bệnh viện,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+S04,#/dich-vu/cham-soc-nguoi-cao-tuoi,Chi tiết chăm sóc người cao tuổi,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+S05,#/dich-vu/dieu-duong-tai-nha,Chi tiết điều dưỡng tại nhà,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+B01,#/booking,Nhập yêu cầu,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+B02,#/booking/kiem-tra,Kiểm tra yêu cầu,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+B03,#/booking/hoan-tat,Tiếp nhận thành công,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+A01,#/ve-chung-toi,Giới thiệu,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+C01,#/cam-nang,Danh sách cẩm nang,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+C02,#/cam-nang/chuan-bi-cham-soc,Chi tiết bài viết 1,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+C03,#/cam-nang/dong-hanh-nguoi-cao-tuoi,Chi tiết bài viết 2,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+C04,#/cam-nang/cham-soc-benh-vien,Chi tiết bài viết 3,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+L01,#/lien-he,Liên hệ,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+F01,#/faq,FAQ,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+P01,#/chinh-sach-bao-mat,Chính sách bảo mật,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+P02,#/dieu-khoan,Điều khoản,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+E01,#/not-found,404,HTML prototype,Chromium in-memory; xem TEST-REPORT.txt
+AD-01,#/admin,Dashboard booking,HTML prototype,Chromium desktop/mobile; xem TEST-REPORT.txt
+AD-02,#/admin/booking,Danh sách booking,HTML prototype,Chromium desktop/mobile; xem TEST-REPORT.txt
+AD-03,#/admin/booking/:id,Chi tiết booking,HTML prototype,Chromium desktop/mobile; xem TEST-REPORT.txt
+AD-04,#/admin/booking/tao-moi,Tạo booking,HTML prototype,Chromium desktop/mobile; xem TEST-REPORT.txt
+AD-05,#/admin/booking/:id/sua,Chỉnh sửa booking,HTML prototype,Chromium desktop/mobile; xem TEST-REPORT.txt
+AD-06,#/admin/lich,Lịch chăm sóc,HTML prototype,Chromium desktop/mobile; xem TEST-REPORT.txt
+AD-07,#/admin/khach-hang,Liên hệ khách hàng,HTML prototype,Chromium desktop/mobile; xem TEST-REPORT.txt
+AD-08,#/admin/dich-vu,Danh mục dịch vụ tham chiếu,HTML prototype,Chromium desktop/mobile; xem TEST-REPORT.txt
+AD-09,#/admin/tu-van-vien,Nhân viên tư vấn,HTML prototype,Chromium desktop/mobile; xem TEST-REPORT.txt
+AD-10,#/admin/bao-cao,Báo cáo booking,HTML prototype,Chromium desktop/mobile; xem TEST-REPORT.txt
+AD-11,#/admin/cau-hinh,Cấu hình demo,HTML prototype,Chromium desktop/mobile; xem TEST-REPORT.txt
+AD-12,#/admin/unknown,Fallback Admin,HTML prototype,Chromium desktop/mobile; xem TEST-REPORT.txt

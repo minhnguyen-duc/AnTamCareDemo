@@ -1,0 +1,19 @@
+Chromium / Playwright; standalone HTML loaded in memory, synthetic data only. Actual OS file navigation, Safari, Edge, backend, auth, notifications NOT RUN.
+Public homepage and Admin link PASS
+Public booking received by Admin with identical ID PASS
+Assignment required; start consultation PASS
+Consultation note and awaiting confirmation PASS
+Confirmation requires capacity and customer agreement PASS
+Confirmed booking visible in calendar PASS
+Reschedule confirmed booking PASS
+Cancel removes active event PASS
+Manual booking creation and edit PASS
+Search, pagination and CSV PASS
+Report filter PASS
+Close confirmed booking PASS
+12 Admin routes desktop PASS
+12 Admin routes mobile and mobile navigation PASS
+Five Admin routes at 320/768/1024/1920px PASS
+Reset demo with confirmation PASS
+17 public routes desktop regression PASS
+No JavaScript page errors PASS
